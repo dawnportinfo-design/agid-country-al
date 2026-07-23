@@ -57,7 +57,23 @@
     {
       "id": "delivery-claim-disabled",
       "required": true
+    },
+    {
+      "id": "postal-source-readiness-recorded",
+      "required": true
     }
   ],
-  "postalSourceReadiness": null
+  "postalSourceReadiness": {
+    "schemaId": "agid-albania-postal-source-readiness-v0.1",
+    "publicationStatus": "draft",
+    "realPostalLookupEnabled": false,
+    "deliveryClaimEnabled": false,
+    "blockedGateIds": [
+      "postal-format-authority-evidence",
+      "postal-mapping-reuse-rights",
+      "administrative-geodata-rights-and-safe-schema",
+      "postal-code-mapping-and-coverage-evidence",
+      "version-freshness-and-correction-path"
+    ]
+  }
 }

@@ -4,7 +4,7 @@
     "version": "agid-postal-country-pack-v0.1",
     "strategyVersion": "agid-postal-country-pack-strategy-v0.1",
     "engineVersion": "agid-postal-code-engine-v0.1-rc",
-    "generatedAt": "2026-07-23T06:12:06.057Z",
+    "generatedAt": "2026-07-23T09:13:40.614Z",
     "countryCode": "AL",
     "countryName": "Albania",
     "repositoryName": "agid-postal-pack-al",
@@ -32,7 +32,7 @@
     "containsRawThirdPartyData": false,
     "officialStatus": "draft",
     "counts": {
-      "sources": 3,
+      "sources": 8,
       "localities": 48,
       "boundaries": 12,
       "landforms": 1,
@@ -174,8 +174,275 @@
         "Open map records are not bundled by default.",
         "Any derived database must keep source-specific attribution and redistribution obligations."
       ]
+    },
+    {
+      "sourceId": "albania-akep-universal-postal-service-authorization-2025",
+      "sourceName": "Albania AKEP universal postal service authorization",
+      "sourceUrl": "https://akep.al/wp-content/uploads/2026/02/Vendim-17.pdf",
+      "provider": "Electronic and Postal Communications Authority of Albania (AKEP)",
+      "licenseOrTerms": "Official Decision 17 grants Posta Shqiptare J.S.C. a five-year individual authorization for universal postal service starting 2025-07-07. It is authority metadata only and does not provide a postcode-mapping license, format definition, or delivery-coverage grant. No carrier operational data is bundled.",
+      "redistributionStatus": "source-metadata-only",
+      "role": "postal regulator and universal-service operator reference; metadata only, not a postcode mapping or delivery-coverage dataset",
+      "transformedFields": [],
+      "confidenceNotes": [
+        "The regulator records the current national universal-service authorization.",
+        "Operator authority is separate from postcode format, mapping rights, coverage, and correction evidence.",
+        "No carrier operational data is retained."
+      ]
+    },
+    {
+      "sourceId": "albania-asig-geoportal-terms",
+      "sourceName": "Albania National Geoportal terms of use",
+      "sourceUrl": "https://geoportal.asig.gov.al/en/info/terms",
+      "provider": "State Authority for Geospatial Information of Albania (ASIG)",
+      "licenseOrTerms": "Official terms allow Geoportal resources only for non-profit and non-commercial use and state that tariffs apply to download and transformation services. The terms do not establish redistribution rights for an AGID postcode or administrative artifact; no geospatial record is acquired or bundled.",
+      "redistributionStatus": "source-metadata-only",
+      "role": "geospatial reuse-terms and publication-safety reference; metadata only, not a postcode mapping or delivery-coverage dataset",
+      "transformedFields": [],
+      "confidenceNotes": [
+        "Public viewing or access does not establish commercial redistribution rights.",
+        "No Geoportal data, services, metadata values, or geometry are retained.",
+        "The terms remain a release gate for any future administrative extract."
+      ]
+    },
+    {
+      "sourceId": "albania-asig-administrative-boundary-metadata",
+      "sourceName": "Albania ASIG administrative-territorial boundary metadata",
+      "sourceUrl": "https://geoportal.asig.gov.al/en/node/956",
+      "provider": "State Authority for Geospatial Information of Albania (ASIG)",
+      "licenseOrTerms": "Official publication records updated administrative-territorial boundary information aligned with DCM 360 dated 2019-05-29. Geometry is excluded and the Geoportal terms do not provide the required general redistribution grant; no boundary, address, parcel, or location record is acquired or bundled.",
+      "redistributionStatus": "source-metadata-only",
+      "role": "administrative-boundary authority and safety-boundary reference; metadata only, not a postcode mapping or delivery-coverage dataset",
+      "transformedFields": [],
+      "confidenceNotes": [
+        "Boundary authority is recorded separately from a releasable key-only extract.",
+        "No geometry, boundary feature, cadastral record, or address-system data is retained.",
+        "Administrative boundaries do not establish postal-code coverage or address-to-postcode mapping."
+      ]
+    },
+    {
+      "sourceId": "albania-instat-administrative-divisions-classification",
+      "sourceName": "Albania INSTAT administrative-divisions classification",
+      "sourceUrl": "https://www.instat.gov.al/en/documentation/classifications/version/?verId=3488",
+      "provider": "Institute of Statistics, Republic of Albania (INSTAT)",
+      "licenseOrTerms": "Official administrative classification page describes counties and municipalities and presents a download surface. Resource-specific reuse terms, version cadence, and a postal crosswalk are not verified; no classification value, locality, postcode, or geographic record is acquired or bundled.",
+      "redistributionStatus": "source-metadata-only",
+      "role": "administrative-classification and unresolved-terms reference; metadata only, not a postcode mapping or delivery-coverage dataset",
+      "transformedFields": [],
+      "confidenceNotes": [
+        "The classification is a useful official authority reference, not a verified reuse grant.",
+        "No administrative value is retained.",
+        "The source does not establish a postcode format, postal mapping, coverage, or correction process."
+      ]
+    },
+    {
+      "sourceId": "al-current-postcode-format-mapping-rights-coverage-and-correction-required",
+      "sourceName": "Albania current postcode format, safe mapping, rights, coverage, and correction authority source",
+      "sourceUrl": "source-metadata-only:albania-current-postcode-format-mapping-rights-coverage-and-correction-required",
+      "provider": "AKEP, Posta Shqiptare, or authority-designated official publisher",
+      "licenseOrTerms": "Not yet acquired and verified as a current safe postcode-only artifact with explicit format authority, reuse terms, coverage, version, and correction evidence; not bundled",
+      "redistributionStatus": "not-bundled",
+      "role": "required gate for national postcode format claims, real postcode lookup, address-to-postcode matching, or delivery-point claims",
+      "transformedFields": [],
+      "confidenceNotes": [
+        "The recorded authorization and administrative sources are not substitutes for a safe offline postcode mapping.",
+        "Do not add postcode rows, administrative keys, boundary data, address matching, delivery coverage, or carrier claims until all release evidence is recorded."
+      ]
     }
   ],
+  "postalSourceReadiness": {
+    "schemaId": "agid-albania-postal-source-readiness-v0.1",
+    "countryCode": "AL",
+    "countryName": "Albania",
+    "evaluatedAt": "2026-07-23T09:13:40.614Z",
+    "postalFormat": {
+      "nationalPattern": null,
+      "formatAuthorityEvidence": false,
+      "unverifiedFormatInferenceRejected": true
+    },
+    "publicationStatus": "draft",
+    "containsPersonalData": false,
+    "containsRawThirdPartyData": false,
+    "realPostalLookupEnabled": false,
+    "deliveryClaimEnabled": false,
+    "sources": [
+      {
+        "sourceId": "albania-akep-universal-postal-service-authorization-2025",
+        "scope": "postal-regulator-and-operator-reference",
+        "authorityStatus": "recorded",
+        "postalMappingEvidence": false,
+        "redistributionStatus": "metadata-only",
+        "version": "AKEP Decision 17; five-year authorization starting 2025-07-07",
+        "retrievedAt": "2026-07-23",
+        "updateCadence": "provider-released",
+        "rawAcquisitionStatus": "not-attempted",
+        "rawRecordsBundled": false
+      },
+      {
+        "sourceId": "albania-asig-geoportal-terms",
+        "scope": "geospatial-reuse-terms-reference",
+        "authorityStatus": "recorded",
+        "postalMappingEvidence": false,
+        "redistributionStatus": "metadata-only",
+        "version": "National Geoportal terms; non-profit and non-commercial use only",
+        "retrievedAt": "2026-07-23",
+        "updateCadence": "unknown",
+        "rawAcquisitionStatus": "terms-restrict-commercial-reuse",
+        "rawRecordsBundled": false
+      },
+      {
+        "sourceId": "albania-asig-administrative-boundary-metadata",
+        "scope": "administrative-boundary-metadata-reference",
+        "authorityStatus": "recorded",
+        "postalMappingEvidence": false,
+        "redistributionStatus": "metadata-only",
+        "version": "administrative-territorial boundaries updated map; DCM 360 dated 2019-05-29",
+        "retrievedAt": "2026-07-23",
+        "updateCadence": "provider-released",
+        "rawAcquisitionStatus": "geometry-excluded",
+        "rawRecordsBundled": false
+      },
+      {
+        "sourceId": "albania-instat-administrative-divisions-classification",
+        "scope": "administrative-classification-reference",
+        "authorityStatus": "recorded",
+        "postalMappingEvidence": false,
+        "redistributionStatus": "metadata-only",
+        "version": "INSTAT administrative-divisions classification; version identifier 3488",
+        "retrievedAt": "2026-07-23",
+        "updateCadence": "unknown",
+        "rawAcquisitionStatus": "terms-not-verified",
+        "rawRecordsBundled": false
+      },
+      {
+        "sourceId": "al-current-postcode-format-mapping-rights-coverage-and-correction-required",
+        "scope": "current-postcode-format-mapping-rights-coverage-and-correction-evidence",
+        "authorityStatus": "unresolved",
+        "postalMappingEvidence": false,
+        "redistributionStatus": "not-bundled",
+        "version": null,
+        "retrievedAt": null,
+        "updateCadence": "unknown",
+        "rawAcquisitionStatus": "not-attempted",
+        "rawRecordsBundled": false
+      }
+    ],
+    "gates": [
+      {
+        "id": "no-personal-or-raw-third-party-data",
+        "label": "The published pack remains metadata and synthetic fixtures only",
+        "status": "passed",
+        "evidence": [
+          "containsPersonalData=false",
+          "containsRawThirdPartyData=false",
+          "rawRecordsBundled=false for every source"
+        ],
+        "blocksRealPostalLookup": false
+      },
+      {
+        "id": "postal-regulator-and-operator-recorded",
+        "label": "The postal regulator and current universal-service operator authorization are recorded as metadata only",
+        "status": "passed",
+        "evidence": [
+          "albania-akep-universal-postal-service-authorization-2025",
+          "postalMappingEvidence=false",
+          "no carrier operational data retained"
+        ],
+        "blocksRealPostalLookup": false
+      },
+      {
+        "id": "administrative-sources-and-terms-recorded",
+        "label": "Official administrative classification and geospatial terms are recorded without acquiring restricted data",
+        "status": "passed",
+        "evidence": [
+          "albania-asig-geoportal-terms",
+          "albania-asig-administrative-boundary-metadata",
+          "albania-instat-administrative-divisions-classification",
+          "rawRecordsBundled=false"
+        ],
+        "blocksRealPostalLookup": false
+      },
+      {
+        "id": "source-acquisition-plan-fails-closed",
+        "label": "Any future mapping snapshot remains external and requires a safe schema, rights, current version, coverage, and correction evidence",
+        "status": "passed",
+        "evidence": [
+          "rawSnapshotStorage=external-nonpublic",
+          "rawRecordsBundled=false",
+          "address, office, contact, cadastral, coordinate, and geometry fields rejected",
+          "allowMappingIngestion=false until all mapping gates are evidenced"
+        ],
+        "blocksRealPostalLookup": false
+      },
+      {
+        "id": "postal-format-authority-evidence",
+        "label": "A current official format definition authorizes a national postcode pattern claim",
+        "status": "blocked",
+        "evidence": [
+          "no current official national format definition acquired",
+          "unverifiedFormatInferenceRejected=true",
+          "nationalPattern=null"
+        ],
+        "blocksRealPostalLookup": true
+      },
+      {
+        "id": "postal-mapping-reuse-rights",
+        "label": "A current official postcode mapping has explicit reuse terms suitable for a safe offline artifact",
+        "status": "blocked",
+        "evidence": [
+          "no current mapping artifact acquired",
+          "ASIG terms restrict general use to non-profit and non-commercial purposes",
+          "postalMappingEvidence=false"
+        ],
+        "blocksRealPostalLookup": true
+      },
+      {
+        "id": "administrative-geodata-rights-and-safe-schema",
+        "label": "Administrative geographic keys have explicit resource-level reuse terms and a safe non-geometry schema",
+        "status": "blocked",
+        "evidence": [
+          "ASIG boundary artifact is geospatial and geometry is excluded",
+          "INSTAT classification reuse terms not verified",
+          "no key-only extract acquired"
+        ],
+        "blocksRealPostalLookup": true
+      },
+      {
+        "id": "postal-code-mapping-and-coverage-evidence",
+        "label": "A current official postcode mapping has been schema-checked and coverage-validated for offline reuse",
+        "status": "blocked",
+        "evidence": [
+          "postalMappingEvidence=false for every source",
+          "no postcode rows acquired",
+          "coverage-not-validated"
+        ],
+        "blocksRealPostalLookup": true
+      },
+      {
+        "id": "version-freshness-and-correction-path",
+        "label": "The mapping has a current version, update cadence, and authority correction path",
+        "status": "blocked",
+        "evidence": [
+          "mapping-version-not-recorded",
+          "no postal mapping update cadence recorded",
+          "correction-path-not-recorded"
+        ],
+        "blocksRealPostalLookup": true
+      }
+    ],
+    "nextRequiredEvidence": [
+      "Obtain a current authority-published postcode format and postcode-only or safe administrative-key mapping artifact with explicit reuse terms; retain any raw snapshot outside public packs and record its hash, URL, retrieval time, version, attribution wording, and coverage.",
+      "Before ingestion, accept only safe postcode and administrative-zone identifiers, reject address, street, number, postal-unit, office, contact, precise-point, geometry, parcel, property, and cadastral fields, and verify that the publication is current.",
+      "Record the authority correction path, update cadence, and coverage validation before enabling any real lookup or delivery claim."
+    ],
+    "nonClaims": [
+      "This pack does not provide a real postcode lookup.",
+      "This pack does not infer an Albanian national postcode pattern from scattered examples or administrative sources.",
+      "This pack does not download, store, or redistribute postcode mappings, ASIG administrative boundaries, INSTAT classification values, addresses, offices, contacts, properties, parcels, or location records.",
+      "This pack does not assert a household, building, street, point, or address-to-postcode match.",
+      "This pack does not assert delivery-point or carrier deliverability coverage."
+    ]
+  },
   "licenseLedger": [
     {
       "subject": "AGID-created country pack metadata",

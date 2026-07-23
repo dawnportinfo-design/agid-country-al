@@ -6,7 +6,7 @@ AGID country repository for Albania (AL).
 
 - Generated from parent repository: `AGID`
 - Country pack contract: `agid-postal-country-pack-v0.1`
-- Generated at: `2026-07-23T06:12:06.057Z`
+- Generated at: `2026-07-23T09:13:40.614Z`
 - Publication status: `draft`
 - Postal lookup and delivery claims: disabled
 
